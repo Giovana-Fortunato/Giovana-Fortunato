@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="./perfil.svg" alt="Prazer, me chamo Giovana" width="100%">
-</p>
+<img src="./perfil.svg" alt="Olá, sou Giovana Fortunato" width="425">
 
-Estudante de Ciência da Computação na UESB. Gosto de criar projetos com dados e inteligência artificial, de modelos de aprendizado de máquina a agentes de atendimento.
+Estudante de Ciência da Computação na UESB, com foco em dados e inteligência artificial.
 
 ### Tecnologias
 
@@ -18,3 +16,8 @@ Estudante de Ciência da Computação na UESB. Gosto de criar projetos com dados
 ![Docker](https://img.shields.io/badge/Docker-140f1a?style=for-the-badge&logo=docker&logoColor=ff8fc0)
 ![n8n](https://img.shields.io/badge/n8n-140f1a?style=for-the-badge&logo=n8n&logoColor=ff8fc0)
 ![GitHub](https://img.shields.io/badge/GitHub-140f1a?style=for-the-badge&logo=github&logoColor=ff8fc0)
+
+### Contato
+
+**E-mail:** [giovanacosta210@gmail.com](mailto:giovanacosta210@gmail.com)<br>
+**LinkedIn:** [linkedin.com/in/giovana-fortunato](https://www.linkedin.com/in/giovana-fortunato/)
